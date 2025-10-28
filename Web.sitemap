@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+
+  <siteMapNode url="" title="Buffalo NY"  description="Buffalo Stuff">
+    <siteMapNode url="~/Default.aspx" title="Main"  description="MainPage" />
+   <siteMapNode url="~/Art.aspx" title="Art"  description="Art" />
+   <siteMapNode url="~/CanadianDeals.aspx" title="Canadian"  description="Canadian" />
+   <siteMapNode url="~/Festivals.aspx" title="Festivals"  description="Festivals" />
+      <siteMapNode url="~/Food.aspx" title="Food"  description="Food" />
+      <siteMapNode url="~/Music.aspx" title="Music"  description="Music" />
+      <siteMapNode url="~/Buffalonian.aspx" title="Speaking Buffalonian"  description="Speaking Buffalonian" />
+     <siteMapNode url="~/Sports.aspx" title="Sports"  description="Sports" />
+    <siteMapNode url="~/Bills.aspx" title="Bills"  description="Bills" />
+    <siteMapNode url="~/Sabres.aspx" title="Sabres"  description="Sabres" />
+    <siteMapNode url="~/BisonsBandits.aspx" title="BisonsBandits"  description="BisonsBandits" />
+    <siteMapNode url="~/Subway.aspx" title="Public Transportation Subway, Airport, Taxis, Where to Stay"  description="BisonsBandits" />
+    <siteMapNode url="~/WebMaster.aspx" title="Web Master"  description="Web Master" />
+  </siteMapNode>
+</siteMap>
+  

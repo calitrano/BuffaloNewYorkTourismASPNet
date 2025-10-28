@@ -1,0 +1,250 @@
+<%@ Master Language="C#" AutoEventWireup="true"  CodeFile="MasterPage.master.cs" Inherits="MasterPage" 
+%>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>Buffalo Tourism</title>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div>
+        <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" />
+        <table style="table-layout: fixed">
+            <tr>
+                <td align="center" style="width: 144px; height: 40px" valign="middle">
+                </td>
+                <td align="center" style="background-position: center center; width: 776px; background-repeat: no-repeat;
+                    height: 40px" valign="top" class=".large">
+                    
+                    <asp:Label ID="headingLabel" runat="server" OnLoad="headingLabel_Load" Text="Label" CssClass=".datarow" Font-Size="Large"></asp:Label></td>
+                <td style="width: 185px; height: 40px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px; height: 302px;" align="center" valign="middle">
+                    &nbsp;</td>
+                <td style="width: 776px; background-position: center center; background-image: url(Images/waterfrontNice.jpg); background-repeat: no-repeat; height: 302px;" align="center" valign="top">
+                    <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/USFLAG.gif" />&nbsp;
+                    <asp:Label ID="Label1" runat="server" CssClass=".datarow" Font-Bold="True" Font-Size="30pt"
+                        Height="53px" Text="       BUFFALO, NY" Width="392px" style="font-family: Fantasy, 'Lucida Calligraphy'"></asp:Label>
+                    <asp:Image ID="Image3" runat="server" ImageUrl="~/Images/CANADAFLAG.gif" /></td>
+                <td style="width: 185px; height: 302px;">
+                    &nbsp;<asp:Calendar ID="Calendar1" runat="server" BackColor="White" BorderColor="Black"
+                        DayNameFormat="Shortest" Font-Names="Times New Roman" Font-Size="10pt" ForeColor="Black"
+                        Height="150px" NextPrevFormat="FullMonth" TitleFormat="Month" Width="75px">
+                        <SelectedDayStyle BackColor="#CC3333" ForeColor="White" />
+                        <SelectorStyle BackColor="#CCCCCC" Font-Bold="True" Font-Names="Verdana" Font-Size="8pt"
+                            ForeColor="#333333" Width="1%" />
+                        <TodayDayStyle BackColor="#CCCC99" />
+                        <OtherMonthDayStyle ForeColor="#999999" />
+                        <DayStyle Width="14%" />
+                        <NextPrevStyle Font-Size="8pt" ForeColor="White" />
+                        <DayHeaderStyle BackColor="#CCCCCC" Font-Bold="True" Font-Size="7pt" ForeColor="#333333"
+                            Height="10pt" />
+                        <TitleStyle BackColor="Black" Font-Bold="True" Font-Size="13pt" ForeColor="White"
+                            Height="14pt" />
+                    </asp:Calendar>
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px; height: 14px;">
+                </td>
+                <td style="width: 776px; height: 14px;" align="center">
+                    &nbsp; &nbsp;
+                    <asp:SqlDataSource
+                        ID="SqlDataSource1" runat="server" 
+                        ConnectionString="buffalodataConnectionString" 
+                        SelectCommand="SELECT * FROM [hitCounter]" ProviderName="System.Data.SqlClient">
+                    </asp:SqlDataSource>  &nbsp&nbsp <!-- Heres the Google Ad -->
+                  <script type="text/javascript"><!--
+google_ad_client = "pub-0548536134971882";
+/* googlead 300x250, created 10/13/10 */
+google_ad_slot = "2147889041";
+google_ad_width = 400;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>    <!-- Heres the Google Ad -->
+                  <script type="text/javascript"><!--
+google_ad_client = "pub-0548536134971882";
+/* googlead 300x250, created 10/13/10 */
+google_ad_slot = "2147889041";
+google_ad_width = 400;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                    <asp:Label ID="statusLabel" runat="server" Text="Label" Visible="False"></asp:Label></td>
+                <td style="width: 185px; height: 14px;">        
+
+</td>
+            </tr>
+            <tr>
+                <td style="width: 144px; height: 26px;">
+                </td>
+                <td style="width: 776px; height: 26px; background-color: red;" class=".datarow" align="center">
+                    <asp:HyperLink ID="HyperLink7" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Default.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Buffalo Main</asp:HyperLink>&nbsp;&nbsp;
+                    <asp:HyperLink ID="HyperLink8" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Art.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Buffalo Art</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink5" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/CanadianDeals.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Canadian Deals</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink6" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Festivals.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="125px">Buffalo Festivals</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink3" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Food.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Buffalo Food</asp:HyperLink>&nbsp;
+                    <asp:HyperLink ID="HyperLink1" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Music.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Buffalo Music</asp:HyperLink>&nbsp;<asp:HyperLink ID="HyperLink9" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Subway.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Public Transpo</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink2" runat="server" CssClass=".label" Font-Bold="False"
+                        Font-Size="Large" Font-Underline="True" ForeColor="Black" NavigateUrl="~/History.aspx"
+                        Style="border-top-style: double; border-right-style: double; border-left-style: double;
+                        border-bottom-style: double" Width="119px">Buffalo History</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink10" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Buffalonian.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Buffalonian Dialect</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink11" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/Sports.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Sports</asp:HyperLink>
+                    <asp:HyperLink ID="HyperLink12" runat="server" CssClass=".label" Font-Size="Large"
+                        Font-Underline="True" ForeColor="Black" NavigateUrl="~/WebMaster.aspx" Style="border-top-style: double;
+                        border-right-style: double; border-left-style: double; border-bottom-style: double"
+                        Width="112px">Web Master</asp:HyperLink></td>
+                <td style="width: 185px; height: 26px;">
+                </td>
+            </tr>
+            <tr>
+            
+                <td style="width: 144px; height: 68px;">
+                </td>
+                <td style="width: 776px; height: 68px;">            
+               
+                </td>
+                <td style="width: 185px; height: 68px;">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px; height: 76px;">
+                </td>
+                <td style="width: 776px; height: 76px;" align="center">
+                    &nbsp;
+                    <asp:ImageButton ID="ImageButton1" runat="server" Height="93px" ImageUrl="~/Images/BeefOnWeck.jpg"
+                        Width="155px" ImageAlign="Middle" />
+                    <asp:ImageMap ID="ImageMap1" runat="server" HotSpotMode="Navigate" ImageAlign="Middle"
+                        ImageUrl="~/Images/beer.jpg" OnClick="ImageMap1_Click" ToolTip="tHI IS YOUR NAV BAR"
+                        Width="91px">
+                        <asp:CircleHotSpot AlternateText="nICK" NavigateUrl="~/Webmaster.aspx" Target="nICK" />
+                        <asp:CircleHotSpot NavigateUrl="~/Bills.aspx" />
+                    </asp:ImageMap>&nbsp;
+                    <asp:Image ID="Image1" runat="server" ImageAlign="Middle" ImageUrl="~/Images/h_wings.jpg" /></td>
+                <td style="width: 185px; height: 76px;">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td style="width: 776px">
+                </td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td style="width: 776px">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        <div style="font-weight: bolder; width: 315px; height: 183px">
+                            </div>
+                    </asp:ContentPlaceHolder>
+                </td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td align="center" style="width: 776px">
+                     <p><b>Great Links:</b></p>
+                    <p><b><a href="http://www.thestar.com/News/article/218078">Article From the Toronto Star</a></b></p>
+                    <p><b><a href="http://www.buffalorising.com/">BUFFALO RISING</a></b></p>
+                    <p><b><a href="http://visitbuffaloniagara.com">Buffalo Niagara Visitors Bureau</a></b></p>
+                    <p><b><a href="http://BuffaloCitylife.com">Buffalo City Life</a></b></p>
+                    <p><b><a href="http://www.buffaloplace.com/aboutus/marketing/summerconcertseries.html">
+                            Buffalo Summer Concert Series - Thursday At the Square&nbsp;</a></b></p>
+                    <p><b><a href="http://www.forgottenbuffalo.com/">Buffalo Tours: here come see the city</a></b></p>
+                    <p><b>&nbsp;<a href="http://artvoice.com/">Buffalo Entertainment - Artvoice
+                            Magazine</a></b></p>&nbsp&nbsp
+                            
+                </td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td align="center" style="width: 776px; font-weight: bold; font-size: medium; font-family: Tahoma, San Serif;">
+                    !!! <a href="http://www.megabus.com">
+                        <img alt="img"  height="72" src="images/logo_megabus.gif" width="348" /></a>
+                    Introductory fares 1 Dollar !!!!&nbsp;
+                    <img alt="img" height="51" src="images/megadriver_icon.gif" width="59" /><p>
+                        MegaBus is now located In Buffalo, making Two Non Stop round trips daily from Toronto
+                        to Buffalo and New York City. You can reserve seats on their site link here --&gt;
+                        <a href="http://www.Megabus.com" class=".datarow" rel="Stylesheet">MegaBus.com</a></p>
+                    <p style="font-weight: bold; font-size: medium; font-family: Tahoma,San Serif">
+                        Departing arrivals are Toronto Royal York Hotel, Buffalo/Niagara International airports
+                        and New York Penn Central station. This will enable you to stop in Buffalo, shop,
+                        have dinner relax, drinks, fun, whatever and if you like, still catch a flight out
+                        of our airport to New York city, or any other destination. See the Buffalo Airport
+                        here --- &gt; <a href="http://www.BuffaloAirport.com">BuffaloAirport.com</a>.&nbsp;
+                        No gas to worry about or traffic relax and let Megabus do the driving. Vehicles
+                        are equipped with Wi-Fi, surf the web or talk to friends on your laptop or PDA while
+                        you enjoy a stress free trip.</p>
+                    <p>
+                        &nbsp;</p>
+                </td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td style="width: 776px" align="center">
+                    <asp:Label ID="Label3" runat="server" Font-Bold="True" Text="If I had my way, I'd shuffle off to to Buffalo; Sit by the Lake and watch the world go by. "
+                        Width="444px" CssClass=".labelMessage" Font-Size="15pt"></asp:Label><strong><span style="font-size: 13pt"></span></strong></td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 144px">
+                </td>
+                <td align="center" style="width: 776px">
+                    <asp:Label ID="Label2" runat="server" Font-Bold="True" Text="John Fogerty 1985" CssClass=".headingMessage" Font-Size="15pt"></asp:Label></td>
+                <td style="width: 185px">
+                </td>
+            </tr>
+        </table>
+        &nbsp;&nbsp;
+    </div>
+    </form>
+</body>
+</html>
